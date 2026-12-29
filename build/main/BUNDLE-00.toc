@@ -1,0 +1,1 @@
+([('main', '/Users/shivampandey/Desktop/MacSpank/dist/main', 'EXECUTABLE')],)
