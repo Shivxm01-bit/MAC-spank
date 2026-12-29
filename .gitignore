@@ -1,0 +1,18 @@
+cat << 'EOF' > .gitignore
+# macOS
+.DS_Store
+
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# PyInstaller build artifacts
+build/
+dist/
+EOF
+
+# Remove build/, dist/, and .DS_Store from Git tracking (keeps them on your computer)
+git rm -rf --cached build/ dist/
+find . -name ".DS_Store" -exec git rm --cached {} + 2>/dev/null
